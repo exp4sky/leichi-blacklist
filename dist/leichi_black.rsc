@@ -1,6 +1,6 @@
 # 由 leichi-blacklist 自动生成，勿手改
 # 源：雷池 WAF 分享分组 x 15
-# 生成时间: 2026-12-02T03:52:55+00:00
+# 生成时间: 2026-12-04T06:44:58+00:00
 /log info "[leichi] 开始导入黑名单 -> leichi_black_all"
 /ip firewall address-list remove [find list="leichi_black_all"]
 /ip firewall address-list
@@ -47903,8 +47903,11 @@
 :do {add address=103.43.9.193/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=103.46.186.148/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=103.64.13.103/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=103.66.148.221/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=103.66.149.154/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=103.68.181.196/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=103.68.195.236/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=103.68.95.197/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=103.71.154.150/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=103.71.154.219/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=103.85.74.115/32 list=leichi_black_all timeout=0} on-error={}
@@ -47962,6 +47965,7 @@
 :do {add address=107.151.212.137/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=107.151.212.54/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=107.172.61.130/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=107.172.62.104/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=107.173.63.216/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=107.178.223.183/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=108.160.170.44/32 list=leichi_black_all timeout=0} on-error={}
@@ -48053,6 +48057,8 @@
 :do {add address=123.57.211.129/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=124.156.105.11/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=124.158.13.141/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=124.158.191.121/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=124.29.224.34/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=125.40.137.244/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=128.1.131.58/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=128.127.105.184/32 list=leichi_black_all timeout=0} on-error={}
@@ -48076,6 +48082,7 @@
 :do {add address=130.12.180.151/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=130.12.180.36/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=130.12.209.147/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=130.12.209.153/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=130.185.232.126/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=134.122.112.228/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=134.122.128.241/32 list=leichi_black_all timeout=0} on-error={}
@@ -48130,6 +48137,7 @@
 :do {add address=138.197.141.146/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=138.199.59.6/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=138.199.60.166/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=138.204.196.136/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=138.68.127.8/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=138.68.84.74/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=139.135.40.153/32 list=leichi_black_all timeout=0} on-error={}
@@ -48216,7 +48224,10 @@
 :do {add address=152.42.185.93/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=152.42.196.173/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=152.67.212.187/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=153.117.1.20/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=153.117.29.1/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=153.117.50.22/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=153.117.70.67/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=153.117.8.55/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=153.75.251.77/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=153.75.87.26/32 list=leichi_black_all timeout=0} on-error={}
@@ -48263,6 +48274,7 @@
 :do {add address=154.39.249.21/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=154.40.43.130/31 list=leichi_black_all timeout=0} on-error={}
 :do {add address=154.40.43.153/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=154.55.127.9/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=154.55.135.12/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=154.55.172.117/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=154.62.226.22/32 list=leichi_black_all timeout=0} on-error={}
@@ -48338,6 +48350,7 @@
 :do {add address=157.55.39.53/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=157.66.146.183/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=157.90.165.137/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=157.90.33.73/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=157.90.33.74/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=158.178.201.63/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=158.94.210.30/32 list=leichi_black_all timeout=0} on-error={}
@@ -48356,6 +48369,7 @@
 :do {add address=16.163.215.251/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=16.163.218.6/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=16.163.43.191/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=160.119.71.27/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=160.16.103.240/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=160.191.243.33/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=160.250.181.123/32 list=leichi_black_all timeout=0} on-error={}
@@ -48370,6 +48384,7 @@
 :do {add address=162.0.239.85/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=162.216.240.8/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=162.245.221.12/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=162.255.251.91/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=163.172.125.253/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=163.245.220.108/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=165.140.86.154/32 list=leichi_black_all timeout=0} on-error={}
@@ -48414,15 +48429,20 @@
 :do {add address=173.249.217.7/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=173.63.31.85/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=175.124.145.102/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=175.195.238.137/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=175.41.145.5/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=175.41.176.23/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=176.113.115.145/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=176.58.99.92/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=176.65.139.131/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=176.65.139.196/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=176.65.139.201/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=176.65.139.202/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=176.65.139.36/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=176.65.139.40/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=176.65.139.46/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=176.65.139.59/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=176.65.139.7/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=176.65.139.80/31 list=leichi_black_all timeout=0} on-error={}
 :do {add address=176.65.139.9/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=176.65.141.182/32 list=leichi_black_all timeout=0} on-error={}
@@ -48433,12 +48453,17 @@
 :do {add address=176.65.149.4/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=176.97.117.201/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=177.4.3.101/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=177.4.3.102/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=177.4.3.107/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=177.4.3.109/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=177.4.3.114/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=177.4.3.118/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=177.4.3.144/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=177.4.3.200/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=177.4.3.34/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=177.4.3.62/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=177.4.3.99/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=177.5.48.9/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=178.128.242.134/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=178.141.159.237/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=178.141.243.153/32 list=leichi_black_all timeout=0} on-error={}
@@ -48540,7 +48565,9 @@
 :do {add address=185.241.208.44/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=185.247.224.154/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=185.254.97.249/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=185.46.70.196/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=185.74.222.81/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=185.93.182.171/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=185.93.221.20/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=185.95.156.76/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=186.2.171.5/32 list=leichi_black_all timeout=0} on-error={}
@@ -48569,6 +48596,8 @@
 :do {add address=192.169.69.26/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=192.227.228.36/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=192.229.115.159/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=192.229.81.81/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=192.229.87.164/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=192.229.87.59/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=192.229.87.92/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=192.238.128.30/32 list=leichi_black_all timeout=0} on-error={}
@@ -48592,18 +48621,22 @@
 :do {add address=192.253.239.196/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=192.3.101.149/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=192.3.243.136/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=192.52.166.135/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=192.71.26.88/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=193.104.179.103/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.124.205.75/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.142.58.102/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.148.16.211/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.161.193.99/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.166.255.171/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=193.178.158.62/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.187.132.176/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.219.97.14/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.233.48.86/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.26.115.178/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.26.115.213/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.29.56.86/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=193.47.62.31/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.70.111.186/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=193.84.3.164/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=194.11.246.69/32 list=leichi_black_all timeout=0} on-error={}
@@ -48626,6 +48659,7 @@
 :do {add address=195.130.202.253/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=195.133.45.237/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=195.177.95.117/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=195.178.110.78/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=195.201.43.40/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=195.26.248.212/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=195.82.147.8/32 list=leichi_black_all timeout=0} on-error={}
@@ -48646,6 +48680,7 @@
 :do {add address=198.44.133.101/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=198.44.185.131/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=198.44.46.58/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=198.44.58.153/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=198.46.178.148/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=198.46.178.152/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=199.2.137.29/32 list=leichi_black_all timeout=0} on-error={}
@@ -48664,8 +48699,10 @@
 :do {add address=200.59.88.88/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=200.69.61.217/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=200.69.61.236/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=202.141.230.214/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=202.146.222.154/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=202.146.222.161/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=202.146.222.194/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=202.146.222.93/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=202.162.99.165/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=202.165.123.162/32 list=leichi_black_all timeout=0} on-error={}
@@ -48710,10 +48747,12 @@
 :do {add address=202.95.8.6/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=203.160.53.244/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=204.0.57.221/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=204.10.194.60/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=204.76.203.30/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=204.95.99.86/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=205.185.125.181/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=205.185.125.185/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=205.234.170.96/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=206.119.124.10/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=206.119.124.126/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=206.119.165.17/32 list=leichi_black_all timeout=0} on-error={}
@@ -48788,6 +48827,7 @@
 :do {add address=209.141.37.141/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=209.141.52.86/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=209.200.246.194/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=209.38.59.247/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=212.11.64.209/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=212.162.149.211/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=212.162.149.39/32 list=leichi_black_all timeout=0} on-error={}
@@ -48812,6 +48852,7 @@
 :do {add address=213.152.162.89/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=213.209.143.62/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=213.209.143.76/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=213.209.159.175/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=216.118.241.218/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=216.126.229.166/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=216.126.236.244/32 list=leichi_black_all timeout=0} on-error={}
@@ -48884,6 +48925,7 @@
 :do {add address=27.124.3.104/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=27.124.3.248/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=27.124.3.31/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=27.124.32.5/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=27.124.34.176/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=27.124.34.195/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=27.124.34.211/32 list=leichi_black_all timeout=0} on-error={}
@@ -48929,12 +48971,14 @@
 :do {add address=3.250.92.156/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=3.33.130.190/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=31.13.190.2/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=31.13.87.34/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=31.3.152.100/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=31.41.244.10/31 list=leichi_black_all timeout=0} on-error={}
 :do {add address=31.41.244.12/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=31.41.244.9/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=31.56.209.129/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=31.56.228.45/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=31.57.34.150/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=31.57.47.45/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=31.57.51.149/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=31.59.137.217/32 list=leichi_black_all timeout=0} on-error={}
@@ -48952,6 +48996,8 @@
 :do {add address=35.225.54.236/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=35.74.112.232/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=35.75.93.241/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=36.255.97.23/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=36.89.252.178/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=36.92.27.251/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=36.93.147.195/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=37.120.210.211/32 list=leichi_black_all timeout=0} on-error={}
@@ -49015,6 +49061,7 @@
 :do {add address=39.105.204.209/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=39.109.116.99/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=39.109.122.128/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=40.67.165.94/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=41.249.228.123/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=42.157.163.147/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=42.226.83.150/32 list=leichi_black_all timeout=0} on-error={}
@@ -49094,6 +49141,7 @@
 :do {add address=45.119.98.39/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.125.219.53/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.126.126.198/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=45.129.56.222/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.13.161.179/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.131.65.10/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.135.194.14/32 list=leichi_black_all timeout=0} on-error={}
@@ -49101,6 +49149,8 @@
 :do {add address=45.14.226.17/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.14.71.16/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.14.71.19/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=45.141.202.158/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=45.141.202.221/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.141.84.60/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.142.166.112/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.142.202.56/32 list=leichi_black_all timeout=0} on-error={}
@@ -49110,10 +49160,12 @@
 :do {add address=45.144.172.150/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.145.73.105/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.148.10.118/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=45.148.10.230/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.149.241.140/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.154.98.248/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.155.126.137/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.159.248.110/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=45.171.124.23/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.192.169.113/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.192.208.165/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.192.208.56/32 list=leichi_black_all timeout=0} on-error={}
@@ -49141,6 +49193,7 @@
 :do {add address=45.221.97.86/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.221.99.101/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.227.254.34/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=45.32.185.122/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.33.18.44/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.33.20.235/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.33.23.183/32 list=leichi_black_all timeout=0} on-error={}
@@ -49154,6 +49207,7 @@
 :do {add address=45.61.136.58/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.61.151.71/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.61.60.169/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=45.63.4.69/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.74.8.89/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.76.44.240/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=45.77.249.79/32 list=leichi_black_all timeout=0} on-error={}
@@ -49273,6 +49327,7 @@
 :do {add address=50.16.27.236/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=51.15.15.47/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=51.159.195.33/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=51.159.5.6/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=51.195.119.62/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=51.195.138.197/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=51.38.112.254/32 list=leichi_black_all timeout=0} on-error={}
@@ -49333,13 +49388,21 @@
 :do {add address=64.42.179.35/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=64.42.179.67/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=64.44.61.136/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=64.62.197.48/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=64.62.203.97/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=64.62.203.98/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=64.86.243.186/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=64.95.11.206/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=65.56.110.100/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=66.132.172.128/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=66.132.172.131/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=66.132.172.154/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=66.132.172.16/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=66.132.172.248/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=66.132.172.250/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=66.132.224.225/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=66.203.155.231/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=66.212.173.225/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=66.234.146.138/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=66.240.205.34/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=66.42.54.228/32 list=leichi_black_all timeout=0} on-error={}
@@ -49375,6 +49438,7 @@
 :do {add address=79.137.46.235/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=79.141.173.120/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=79.142.76.244/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=79.165.88.136/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=8.209.61.202/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=8.210.100.5/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=8.210.12.177/32 list=leichi_black_all timeout=0} on-error={}
@@ -49399,6 +49463,7 @@
 :do {add address=8.212.102.187/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=8.212.102.190/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=8.213.134.222/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=8.213.197.208/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=8.213.215.96/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=8.213.233.144/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=8.217.244.40/32 list=leichi_black_all timeout=0} on-error={}
@@ -49416,6 +49481,7 @@
 :do {add address=8.218.234.46/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=8.218.85.22/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=8.218.92.134/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=8.220.205.172/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=8.222.225.8/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=80.94.93.205/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=80.96.113.59/32 list=leichi_black_all timeout=0} on-error={}
@@ -49442,7 +49508,9 @@
 :do {add address=84.32.84.32/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=84.38.135.9/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=84.49.158.175/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=85.105.125.15/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=85.121.125.86/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=85.121.244.41/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=85.121.54.199/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=85.17.155.52/31 list=leichi_black_all timeout=0} on-error={}
 :do {add address=85.17.31.82/32 list=leichi_black_all timeout=0} on-error={}
@@ -49463,6 +49531,7 @@
 :do {add address=89.163.135.20/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=89.238.150.43/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=89.31.121.220/32 list=leichi_black_all timeout=0} on-error={}
+:do {add address=89.46.234.30/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=91.143.171.160/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=91.193.7.162/32 list=leichi_black_all timeout=0} on-error={}
 :do {add address=91.195.240.12/32 list=leichi_black_all timeout=0} on-error={}
